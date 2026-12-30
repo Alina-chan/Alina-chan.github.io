@@ -571,3 +571,9 @@ h2 + .job { border-top: 0; padding-top: 4px; }
   .skills dd::after { content: ""; display: block; margin-bottom: 2pt; }
   .skills li:not(:last-child)::after { content: ", "; }
 }
+
+/* On paper, a table and the opening of a technical section stay in one piece. */
+@media print {
+  .portfolio table { break-inside: avoid; }
+  .portfolio details.tech > summary { break-after: avoid; list-style: none; }
+}
