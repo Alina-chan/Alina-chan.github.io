@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>CV · Alina Balaur</title>
+  <meta name="description" content="CV, by Alina Balaur.">
+  <meta property="og:title" content="CV">
+  <meta property="og:description" content="By Alina Balaur, software engineer.">
+  
+  <meta property="og:type" content="website">
+  
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:,">
+  <!-- Inter for reading, Space Grotesk for headings. Without them the system sans takes over. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  
+</head>
+
+
+
+
+
+<body class="cv">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <div class="bar-in">
+      <a class="brand" href="/">Alina Balaur</a>
+      <nav aria-label="Site">
+        <a href="/portfolio.html">Portfolio</a>
+        <a href="/cv.html" aria-current="page">CV</a>
+        <a class="wide" href="https://www.linkedin.com/in/alinabalaur">LinkedIn</a>
+        <a class="wide" href="https://github.com/Alina-chan">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="window">
+    
+
+    <div class="col">
+      <main id="main" class="pane" tabindex="-1">
+        <h1>Alina Balaur</h1>
+<p class="cv-title">Fullstack Engineer | Backend Architecture | AWS</p>
+<p class="cv-contact">
+  <span>Remote, UTC+8</span>
+  <a href="mailto:alina.balaur.x@gmail.com">alina.balaur.x@gmail.com</a>
+</p>
+<p class="cv-contact">
+  <a href="https://www.linkedin.com/in/alinabalaur">linkedin.com/in/alinabalaur</a>
+  <a href="https://github.com/Alina-chan">github.com/Alina-chan</a>
+  <a class="print" href="https://alina-chan.github.io/">alina-chan.github.io</a>
+</p>
+<p class="screen"><a class="button" href="/Alina-Balaur-CV.pdf" download>Download PDF</a></p>
+
+<h2>Profile</h2>
+<p>Co-founder and CTO of Zenko Gaming, where I architect, run, and scale a live multi-service gaming platform on AWS. I taught myself programming and have worked professionally since 2015, moving from digital agencies to Beat, Mysten Labs, and early-stage startups, each step into harder systems and new people to build for. Being fullstack made each switch work, and my depth is in backend services, live operations, and technical leadership.</p>
+
+<h2>Experience</h2>
+
+<div class="job">
+  <h3>Co-founder and CTO<span>Zenko Gaming</span></h3>
+  <p class="when">Sep 2025 to Present</p>
+  <p class="about">Skill you can prove: players compete in tournaments and solo challenges, earn rewards, and build a reputation on their gamer profile; invited streamers can host tournaments for their communities. Open beta, launched December 2026; now scaling up.</p>
+  <ul>
+    <li>Architect and build the platform: backend services, the challenge engine, event indexing, the web app, and admin tools; specify the mobile app, now in development.</li>
+    <li>Designed and wrote a new challenge engine, now serving seven games: it builds each player’s challenges from their own match history, shows three at a time chosen for fit and variety, sets each reward from that player’s chance of clearing it, and recalibrates from every settled result. Deterministic by design, so every release is checked against stored results before it reaches players.</li>
+    <li>Made correctness under failure a design rule: each challenge settles exactly once, rewards are computed by contracts I architected and wrote, not our servers, and event indexing stays complete through redeploys and node failures.</li>
+    <li>Built the integrations with the third-party game data providers the platform depends on, including one consumed through the provider’s MCP server. Paid providers have daily budgets and fall back to free endpoints instead of failing.</li>
+    <li>Run production on AWS with Terraform, ECS, RDS PostgreSQL, Redis, Docker, and GitHub Actions, and put in the safety nets it runs on: automatic rollbacks, rehearsed database migrations, deploys refused when their migration has not run, CloudWatch alerting with runbooks, and Sentry. Led the scale-up for open launch: ran the capacity review, set the hardening priorities, and shipped the first round.</li>
+    <li>Lead a remote engineering team: review their code, set priorities through issue triage, and run 1:1s and deploys; write the architecture, compliance, and onboarding docs the team ships from. Brought our UI/UX designer into frontend development, where he now ships features and takes the lead on more of them.</li>
+    <li>Use AI tools daily and build custom ones for specific jobs: a synthetic-player simulator that ran seeded personas through the platform’s own code, with stand-ins for game data and the ledger, to test the challenge engine; agent workflows for code review and production-error triage; and tested guard scripts that keep coding agents from changing production.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <h3>Technical Architect, contract<span>AlphaFi</span></h3>
+  <p class="when">Aug 2025 to Feb 2026</p>
+  <p class="about">AlphaFi and its lending protocol, AlphaLend.</p>
+  <ul>
+    <li>Designed and built AlphaLend’s portfolio analytics end to end, from Rust services to the frontend page, calculating each account’s positions, interest, and PnL from its blockchain history.</li>
+    <li>Designed and wrote AlphaFi’s event indexer in Rust: live and historical indexing of blockchain data across multiple nodes, with failover and gap detection so redeployments and outages leave no missing data.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <h3>CTO<span>Arttoo</span></h3>
+  <p class="when">Jan 2025 to Jul 2025</p>
+  <p class="about">An early-stage art investment platform, planned to grow into lending against art.</p>
+  <ul>
+    <li>Took the product from a blank page to the planned MVP: designed the smart contract architecture and the fullstack integration around it, set up and ran infrastructure and developer operations, and led two junior engineers.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <h3>Solutions Engineer<span>Mysten Labs</span></h3>
+  <p class="when">Nov 2022 to Dec 2024</p>
+  <p class="about">Hybrid, Athens, Greece.</p>
+  <ul>
+    <li>Turned partners’ user journeys and requirements into architecture, smart contracts, and integrations across gaming, social video, crypto exchanges, and DeFi, built so their teams could take over and maintain them.</li>
+    <li>Shipped the SuiPlay0x1 gaming handheld preorder in about a month with a team of three: wrote the smart contracts and frontend, integrated payments from the backend through to the frontend, and was on the triage team after launch.</li>
+    <li>Rose to lead the team’s six-person Move specialist group, alongside partner work, and later stepped in as interim tech lead: held the team’s Move code to the language’s standards and best practices, took in new partner projects and assigned the team’s work with the partnerships and program managers, and worked with the core developer and developer relations teams on shared work, including educational material for the community.</li>
+    <li>Ran security pre-reviews of partner code before it went to external audit firms, then helped partners resolve the auditors’ findings; judged hackathon submissions.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <h3>Fullstack Web Developer, previously WordPress Engineer<span>Beat (acquired by FreeNow)</span></h3>
+  <p class="when">Jan 2019 to Nov 2022</p>
+  <p class="about">A ride-hailing platform in Greece and Latin America. Athens, Greece.</p>
+  <ul>
+    <li>Owned the internal dashboard web applications used across Greece and Latin America, from the interface to the backend.</li>
+    <li>Partnered with marketing and product managers to ship product initiatives and campaigns, building the custom plugins they needed.</li>
+    <li>Diagnosed production issues in the Go services behind the app, with the backend team.</li>
+    <li>Automated operational workflows and integrations with Python, Bash, and GitHub Actions.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <h3>Assistant project manager to self-taught web developer<span>PSIMITIS, TIPSONLINE, and Hellenic Technologies in Athens</span></h3>
+  <p class="when">2015 to 2018</p>
+</div>
+
+<h2>Technical Skills</h2>
+<dl class="skills">
+  <dt>Languages</dt>
+  <dd><ul><li>TypeScript</li><li>Rust</li><li>Python</li><li>SQL</li><li>Move</li><li>JavaScript</li></ul></dd>
+  <dt>Backend and data</dt>
+  <dd><ul><li>Node.js</li><li>Express</li><li>REST</li><li>gRPC</li><li>WebSockets</li><li>PostgreSQL</li><li>Redis</li><li>Prisma</li><li>Event indexing</li></ul></dd>
+  <dt>Frontend</dt>
+  <dd><ul><li>React</li><li>Next.js</li></ul></dd>
+  <dt>Cloud and operations</dt>
+  <dd><ul><li>AWS (ECS, RDS, ElastiCache)</li><li>Terraform</li><li>Docker</li><li>CI/CD (GitHub Actions)</li><li>CloudWatch</li><li>Sentry</li></ul></dd>
+  <dt>Architecture</dt>
+  <dd><ul><li>Distributed and multi-service systems</li><li>Event-driven design</li><li>Live-service operations</li><li>Monitoring</li><li>Diagnostics</li></ul></dd>
+  <dt>AI tooling</dt>
+  <dd><ul><li>Claude Code</li><li>Custom agents and workflows for testing, review, and triage</li><li>Model Context Protocol (MCP)</li></ul></dd>
+  <dt>Practices</dt>
+  <dd><ul><li>Design docs and RFCs</li><li>Code review</li><li>Incident triage</li><li>Mentoring</li></ul></dd>
+</dl>
+
+<h2>Education</h2>
+<div class="job">
+  <h3>BSc, Digital Systems<span>University of Piraeus</span></h3>
+  <p class="about">Communication and Network Systems. Athens, Greece.</p>
+</div>
+
+<h2>Languages</h2>
+<p>English (professional), Greek (native), Mandarin (early beginner, not yet conversational).</p>
+
+<h2>Location</h2>
+<p>Based in Shanghai and open to remote roles. Greek citizen (EU). Roles based in China require employer sponsorship.</p>
+
+      </main>
+
+      
+    </div>
+  </div>
+
+  <footer class="foot">
+    <div class="foot-in">
+      <span>Alina Balaur, software engineer</span>
+      <a href="mailto:alina.balaur.x@gmail.com">alina.balaur.x@gmail.com</a>
+      <a href="https://www.linkedin.com/in/alinabalaur">LinkedIn</a>
+      <a href="https://github.com/Alina-chan">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="/assets/interactive.js" defer></script>
+  
+</body>
+</html>

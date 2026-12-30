@@ -1,0 +1,5 @@
+# This repository is public and holds only generated files. Documents stay out by default.
+*.pdf
+!/Alina-Balaur-CV.pdf
+
+.DS_Store
